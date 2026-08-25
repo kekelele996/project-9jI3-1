@@ -1,6 +1,6 @@
-export function createEmptyLayer(width, height) {
+export function createEmptyLayer(width, height, idGen = generateId) {
   return {
-    id: generateId('layer'),
+    id: idGen('layer'),
     name: '图层',
     visible: true,
     pixels: createPixelData(width, height, null)
